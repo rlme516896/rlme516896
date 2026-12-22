@@ -2,9 +2,11 @@
 
 # Hi, I'm Field 👋
 
-**AI 專案講師**　/　Yilan, Taiwan
+**AI 專案講師 × 自動化技術開發**　/　Yilan, Taiwan
 
-我帶學員用 AI 把想法做成能操作的原型，也透過 [贏流自動化 AutoWinFlow](https://autowinflow.com) 開發客製化工具。數學背景讓我習慣先問「怎麼驗證？」。在課堂上，我請學員用反例測試程式。在專案裡，我會先找出資料可能出錯的地方。
+我帶學員用 AI 把想法做成能操作的原型，也透過 [贏流自動化 AutoWinFlow](https://autowinflow.com) 幫企業整合試算表、網站與 API。
+
+我用 Python 擷取公開資料、檢查缺漏、定時寄送報表，也開發派車簽到等客製化管理系統。設計流程時，我會先確認哪些步驟能自動執行，哪些例外需要交給人判斷。
 
 <br clear="right">
 
@@ -27,6 +29,6 @@
 
 ---
 
-I’m an AI project instructor in Taiwan and build automation tools for small teams. I’m interested in how we can test assumptions, from a learner's first program to a financial time series.
+I’m an AI project instructor and automation developer based in Taiwan. I connect spreadsheets, websites and APIs to automate reporting and dispatch workflows. I’m interested in how we can test assumptions, from a learner's first program to a financial time series.
 
 [個人網站原始碼](./index.html) · [網站使用說明](./GUIDE.md)
