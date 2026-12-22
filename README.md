@@ -6,9 +6,13 @@
 
 我用 Python 和 API 串接派車、報表與通知流程，也帶學員用 AI 把想法做成可測試的原型。
 
-**專長**　Python 自動化、網頁資料擷取、API 串接、全端網站開發與 AI 專案教學
-
-**興趣**　量化交易與策略回測、數學建模、演算法解題與資訊安全
+| 💻 專長 | 🔭 興趣 |
+| --- | --- |
+| 🐍 Python 自動化 | 📈 量化交易與策略回測 |
+| 🌐 網頁爬蟲 | 📐 數學建模 |
+| 🔗 API 串接 | 🧩 演算法解題 |
+| 🖥️ 全端網站開發 | 🛡️ 資訊安全 |
+| 🎓 AI 專案教學 | [查看互動版 ↗](https://rlme516896.github.io/rlme516896/#flow) |
 
 [field@autowinflow.com](mailto:field@autowinflow.com) · [贏流自動化](https://autowinflow.com)
 
